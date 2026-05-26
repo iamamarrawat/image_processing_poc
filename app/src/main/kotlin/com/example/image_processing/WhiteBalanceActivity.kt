@@ -737,7 +737,7 @@ private fun applyWhiteBalanceToFace(
         // --- Shades of Gray (Minkowski p-norm), p = 6 ---
         // For p=1 this is Gray World; p=∞ is Max-RGB (white patch).
         // p=6 is the Finlayson/Trezzi sweet spot for real-world scenes.
-        val p = 6.0
+        val p = 6.0 // 2.0, 4.0, 6.0, 8.0
         val patchChannels = ArrayList<Mat>()
         Core.split(patch, patchChannels)
 

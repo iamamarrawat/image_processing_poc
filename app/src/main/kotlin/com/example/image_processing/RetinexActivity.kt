@@ -709,7 +709,7 @@ private fun applyRetinexToFace(
             srcFloat,
             blurred,
             org.opencv.core.Size(0.0, 0.0),
-            8.0
+            8.0 // 3.0, 5.0, 8.0, 12.0, 20.0
         )
 
         Core.add(

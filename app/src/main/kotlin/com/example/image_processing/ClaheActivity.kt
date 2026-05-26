@@ -568,7 +568,7 @@ class ClaheActivity : ComponentActivity() {
             val clahe =
                 Imgproc.createCLAHE()
 
-            clahe.clipLimit = 1.0
+            clahe.clipLimit = 0.5 // 0.5, 0.7, 1.0, 1.5, 2.0
 
             clahe.tilesGridSize =
                 CvSize(8.0, 8.0)

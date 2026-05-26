@@ -550,7 +550,7 @@ class GammaCorrectionActivity : ComponentActivity() {
                     CvType.CV_8UC1
                 )
 
-            val gamma = 0.75
+            val gamma = 0.75 // 0.25, 0.50, 0.75
 
             val lutData =
                 ByteArray(256)
